@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #555;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor {
+    background-color: white;
+    width: 900px; /* Ancho estándar de hoja */
+    display: flex;
+    min-height: 1150px; /* Altura para que quepa todo */
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* --- LATERAL GRIS --- */
+.lateral {
+    background-color: #d3d3d3; /* Gris igual a la foto */
+    width: 32%;
+    padding: 25px 20px;
+    border-right: 1px solid #ccc;
+}
+
+.foto {
+    width: 140px;
+    height: 140px;
+    border-radius: 5px; /* Foto cuadrada con bordes suaves */
+    display: block;
+    margin: 0 auto 20px auto;
+    object-fit: cover;
+}
+
+.lateral h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #999;
+    margin: 25px 0 10px 0;
+    color: #333;
+}
+
+/* Estilo para todas las listas de la izquierda */
+.datos p, .habilidades p, .idiomas p, .hobbies p {
+    font-size: 11px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #444;
+}
+
+.datos img {
+    width: 15px; /* Iconos pequeños */
+}
+
+/* --- PRINCIPAL BLANCO --- */
+.principal {
+    width: 68%;
+    padding: 40px 30px;
+}
+
+.nombre-cabecera h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #222;
+    text-transform: uppercase;
+}
+
+/* Estilos de los Títulos de Bloque (Barras de colores) */
+h2 {
+    font-size: 16px;
+    padding: 5px 10px;
+    margin-bottom: 12px;
+    border-radius: 2px;
+}
+
+.bloque-verde { margin-bottom: 25px; }
+.bloque-verde h2 { background-color: #e2efda; border: 1px solid #7ea67e; color: #385723; }
+
+.bloque-azul { margin-bottom: 25px; }
+.bloque-azul h2 { background-color: #ddebf7; border: 1px solid #8ea9db; color: #1f3864; }
+
+.bloque-rojo h2 { background-color: #fbe5e1; border: 1px solid #e6a8a8; color: #843c39; }
+
+/* Formato de Experiencia (Título a la izq, Fecha a la der) */
+.item-cabecera {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+    border-bottom: 1px solid #eee; /* Línea sutil separadora */
+    padding-bottom: 2px;
+}
+
+/* Textos de descripción */
+p {
+    font-size: 12px;
+    margin-top: 4px;
+    text-align: justify;
+    line-height: 1.4;
+}
+
+em {
+    font-size: 12px;
+    color: #666;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Otros Conocimientos en 2 columnas */
+.conocimientos-grid {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+}
+
+.conocimientos-grid ul {
+    list-style: none; /* Sin puntos default, los puse en HTML */
+    width: 45%;
+}
+
+.conocimientos-grid li {
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .contenedor { flex-direction: column; width: 100%; }
+    .lateral, .principal { width: 100%; }
+}
